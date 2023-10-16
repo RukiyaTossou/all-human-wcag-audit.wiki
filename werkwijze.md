@@ -1,2 +1,0 @@
-# Lighthouse-testen
-# Handmatig-handmatig
