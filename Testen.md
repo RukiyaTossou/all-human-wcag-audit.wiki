@@ -13,6 +13,10 @@ Contrast
 
 *Achtergrond en voorgrond kleuren hebben geen "sufficient contrast ratio". De kleuren Oranje op wit worden gebruikt en dat is voor sommige gebruikers niet te lezen.
 
+Tab-test
+Ik heb ook de tab-test gedaan. Dat was erg lastig met deze pagina, omdat op bepaalde plekken informatie werd overgeslagen. 
+
+
 
 
 
