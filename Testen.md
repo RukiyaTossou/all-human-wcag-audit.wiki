@@ -15,10 +15,12 @@ Contrast
 
 
 # Handmatig
-Keyboard
+**Keyboard**
+
 Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet geen duidelijke focus ring als je er doorheen gaat. De volgorde is heel erg onlogisch, je gaat van links naar beneden naar boven enz en ook worden er soms element overgeslagen.
 
-Screenreader
+**Screenreader**
+
 De website heeft een aantal afbeeldingen die geen beschrijving hebben bij de alt, maar ook een aantal links zonder beschrijving. De met een screenreader weet je dus niet wat die link doet of wat voor afbeelding dat is. 
 
 Headings and landmarks 
