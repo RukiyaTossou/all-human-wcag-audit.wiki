@@ -21,9 +21,12 @@ Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab 
 Screenreader
 De website heeft een aantal afbeeldingen die geen beschrijving hebben bij de alt, maar ook een aantal links zonder beschrijving. De met een screenreader weet je dus niet wat die link doet of wat voor afbeelding dat is. 
 
+Headings and landmarks 
+
+Interactive elements
+
 Vergelijk de lijst met de checklist van de A11Y Project checklist. 
 
 
-Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
+
 Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
-Documenteer je bevindingen in de Wiki
