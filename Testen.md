@@ -13,16 +13,16 @@ Contrast
 
 *Achtergrond en voorgrond kleuren hebben geen "sufficient contrast ratio". De kleuren Oranje op wit worden gebruikt en dat is voor sommige gebruikers niet te lezen.
 
-Tab-test
-Ik heb ook de tab-test gedaan. Dat was erg lastig met deze pagina, omdat op bepaalde plekken informatie werd overgeslagen. 
-
-
-
-
 
 # Handmatig
-Vergelijk de lijst met de checklist van de A11Y Project checklist. Je zult dan zien dat hier (ongeveer) dezelfde checks staan maar dan anders georganiseerd
-Begin met het testen van de website met je keyboard, zoals beschreven in het artikel "How To Do an Accessibility Review - Start with the keyboard"
+Keyboard
+Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet geen duidelijke focus ring als je er doorheen gaat. De volgorde is heel erg onlogisch, je gaat van links naar beneden naar boven enz en ook worden er soms element overgeslagen.
+
+Screenreader
+
+Vergelijk de lijst met de checklist van de A11Y Project checklist. 
+
+
 Test de website met een screenreader, zoals beschreven in het artikel "How To Do an Accessibility Review - Try it with a screen reader"
 Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
 Documenteer je bevindingen in de Wiki
