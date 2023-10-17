@@ -26,9 +26,6 @@ De website heeft een aantal afbeeldingen die geen beschrijving hebben bij de alt
 In deze website word er wel gebruik gemaakt van een header, main en footer. Ik zie dat eer geen gebruik wordt gemaakt van H1-H6, daardoor gaat de tab test niet goed. In de  html code wordt role="application" niet gebruikt. 
 
 **Interactive elements**
-
-Vergelijk de lijst met de checklist van de A11Y Project checklist. 
-
+Alle buttons hebben een algemene naam, dus geen naam waardoor je weet wat die button doet en waar die je naartoe brengt.
 
 
-Test de interactive elements en headings and landmarks van de website, zoals beschreven in het artikel "How To Do an Accessibility Review"
