@@ -1,6 +1,9 @@
 # Lighthouse
 
-![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/066f2fbd-d019-43eb-9921-496c2f2399b7)
+Voor de lighthouse test heb ik de website nieuw-sloten.nl gebruikt. 
+
+![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/eacb3b03-f3b1-4687-a59d-d3ab3d440e50)
+
 
 Deze pagina heeft een erg lage score gekregen, er zijn een aantal problemen: 
 
@@ -17,7 +20,7 @@ Contrast
 # Handmatig
 **Keyboard**
 
-Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet geen duidelijke focus ring als je er doorheen gaat. De volgorde is heel erg onlogisch, je gaat van links naar beneden naar boven enz en ook worden er soms element overgeslagen.
+Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet geen duidelijke focus ring als je er doorheen gaat. De volgorde is heel erg onlogisch en soms wordt er een element overgeslagen.
 
 **Screenreader**
 De website heeft een aantal afbeeldingen die geen beschrijving hebben bij de alt, maar ook een aantal links zonder beschrijving. De met een screenreader weet je dus niet wat die link doet of wat voor afbeelding dat is. 
