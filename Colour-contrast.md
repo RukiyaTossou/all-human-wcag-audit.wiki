@@ -2,9 +2,7 @@ Van de zelfde website ga ik de testen of de "colour contrast" goed of slecht is.
 Ik gebruik Colour Contrast Analyzer (CCA) om dit te kunnen doen.
 
 Als eerst begin ik met het testen van de normale tekst. 
-De normale tekst heeft de kleuren grijs en wit. Zoals je ziet het contrast geslaagd voor AA (grote tekst en normale tekst}, maar niet voor AAA (normale tekst). 
-
-
+De normale tekst heeft de kleuren grijs en wit. Zoals je ziet het contrast geslaagd voor AA (grote tekst en normale tekst}, maar niet voor AAA (normale tekst). Als deze kleuren waren gekozen voor een grote tekst zou het dus wel slagen.
 
 **Normale tekst**
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/52cfa2dc-7add-4daa-8ac3-576ea6790363)
