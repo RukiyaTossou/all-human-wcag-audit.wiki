@@ -11,4 +11,4 @@
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/61e05c77-e6b0-4b4a-9696-4d4178785e58)
 
 **icon**
-![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/d0251f23-4dac-4539-9a33-c251ac8c6b69)
+![icons_wiki-edit](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/85adcd8d-8f38-44b5-a625-baf7543fada4)
