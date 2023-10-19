@@ -32,7 +32,7 @@ Ik heb in de code van de website gezocht naar "aria". Hier wordt gebruik gemaakt
 
 **Headings and landmarks**
 
-In deze website word er wel gebruik gemaakt van een header, main en footer. Ik zie dat eer geen gebruik wordt gemaakt van H1-H6, daardoor gaat de tab test niet goed. In de  html code wordt role="application" niet gebruikt. 
+In deze website word er wel gebruik gemaakt van een header, main en footer. Ik zie dat eer geen gebruik wordt gemaakt van H1-H6, daardoor gaat de tab test niet goed. In de  html code wordt role="application" niet gebruikt dat is goed, omdat als je dat wel gebruikt de standaardtoetsenbordcommando's die schermlezergebruikers gebruiken om door de pagina te navigeren niet meer zullen werken.
 
 **Interactive elements**
 Alle buttons hebben een algemene naam, dus geen naam waardoor je weet wat die button doet en waar die je naartoe brengt.
