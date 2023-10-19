@@ -7,8 +7,9 @@ De normale tekst heeft de kleuren grijs en wit. Zoals je ziet het contrast gesla
 **Normale tekst**
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/52cfa2dc-7add-4daa-8ac3-576ea6790363)
 
-De Grote teksten in van deze website zijn allemaal in het zwart met een oranje achtergrond.
 **Grote tekst**
+De Grote teksten in van deze website zijn allemaal in het zwart met een oranje achtergrond. Het resultaat is goed en dus ook geslaagd voor contrast AAA. Zelf heb ik onderzocht wanneer het dan niet zo slagen voor contrast AAA. Ik heb de lichtheid van de oranje aangepast om te kijken hoeveel donkerder de kleur moet zijn om niet te slagen voor AAA. Als conclusie zit de oranje kleur precies op de grens van het slagen.
+
 
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/e7a8ba64-1e80-4f00-ba73-f11fb21ff7ad)
 
