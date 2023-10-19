@@ -1,6 +1,8 @@
 Van de zelfde website ga ik de testen of de "colour contrast" goed of slecht is. 
 Ik gebruik Colour Contrast Analyzer (CCA) om dit te kunnen doen.
-Als eerst begin ik met het testen van de normale tekst
+
+Als eerst begin ik met het testen van de normale tekst. 
+Uit de test is gebleken dat 
 
 
 
