@@ -20,7 +20,7 @@ Achtergrond en voorgrond kleuren hebben geen "sufficient contrast ratio". De kle
 # Handmatig
 **Keyboard**
 
-Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet wel een focus ring als je er doorheen gaat met je tab. Soms raak je de focus ring even kwijt en na een paar keer verschijnt het weer. Dit komt door het menu dat verborgen is.
+Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt navigeren is dat soms lastig. Je ziet wel een focus ring als je er doorheen gaat met je tab. Soms raak je de focus ring even kwijt en na een paar keer verschijnt het weer. Dit komt door het menu dat verborgen is.
 
 
 **Screenreader**
