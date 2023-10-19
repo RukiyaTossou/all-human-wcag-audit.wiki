@@ -12,9 +12,9 @@ Namen en Labels
 * De image <img> hebben geen alt attributen. 
 * De links <a> hebben geen zichtbare naam.
 
-Contrast 
+**Contrast**
 
-*Achtergrond en voorgrond kleuren hebben geen "sufficient contrast ratio". De kleuren Oranje op wit worden gebruikt en dat is voor sommige gebruikers niet te lezen.
+Achtergrond en voorgrond kleuren hebben geen "sufficient contrast ratio". De kleuren Oranje op wit worden gebruikt en dat is voor sommige gebruikers niet te lezen.
 
 
 # Handmatig
