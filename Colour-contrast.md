@@ -1,8 +1,14 @@
-**Normale text**
+Van de zelfde website ga ik de testen of de "colour contrast" goed of slecht is. 
+Ik gebruik Colour Contrast Analyzer (CCA) om dit te kunnen doen.
+Als eerst begin ik met het testen van de normale tekst
+
+
+
+**Normale tekst**
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/52cfa2dc-7add-4daa-8ac3-576ea6790363)
 
 
-**Grote text**
+**Grote tekst**
 
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/e7a8ba64-1e80-4f00-ba73-f11fb21ff7ad)
 
