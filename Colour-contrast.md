@@ -24,4 +24,7 @@ De buttons hebben kleuren licht grijs en wit. Deze buttons zijn voor geen enkele
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/61e05c77-e6b0-4b4a-9696-4d4178785e58)
 
 **icon**
+
+De contrast test voor de iconen is ook niet geslaagd. Het probleem ligt bij de twee kleuren oranje en wit, die beiden te licht zijn. Ik heb geprobeerd om de oranje kleur wat donkerder te maken maar dat werd bijna bruin. Het is dus beter om een andere kleur te gebruiken of om de iconen zelf nog een andere achtergrond kleur te geven(als vlak er achter)  
+
 ![icons_wiki-edit](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/85adcd8d-8f38-44b5-a625-baf7543fada4)
