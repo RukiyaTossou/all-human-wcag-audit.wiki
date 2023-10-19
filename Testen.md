@@ -25,6 +25,9 @@ Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab 
 
 **Screenreader**
 De website heeft een aantal afbeeldingen die geen beschrijving hebben bij de alt, maar ook een aantal links zonder beschrijving. De met een screenreader weet je dus niet wat die link doet of wat voor afbeelding dat is. 
+Ik heb in de code van de website gezocht naar "aria". 
+![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/ff72706a-a027-4b08-b013-a2c166c0dc0c)
+
 
 **Headings and landmarks **
 In deze website word er wel gebruik gemaakt van een header, main en footer. Ik zie dat eer geen gebruik wordt gemaakt van H1-H6, daardoor gaat de tab test niet goed. In de  html code wordt role="application" niet gebruikt. 
