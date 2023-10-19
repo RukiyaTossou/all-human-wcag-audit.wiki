@@ -7,7 +7,7 @@ De normale tekst heeft de kleuren grijs en wit. Zoals je ziet het contrast gesla
 **Normale tekst**
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/52cfa2dc-7add-4daa-8ac3-576ea6790363)
 
-
+De Grote teksten in van deze website zijn allemaal in het zwart met een oranje achtergrond.
 **Grote tekst**
 
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/e7a8ba64-1e80-4f00-ba73-f11fb21ff7ad)
