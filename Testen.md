@@ -10,7 +10,7 @@ Deze pagina heeft een erg lage score gekregen, er zijn een aantal problemen:
 Namen en Labels
 
 * De image <img> hebben geen alt attributen. 
-* De links <a> hebben geen zichtbare naam.
+* De links <a> hebben geen herkenbare naam.
 
 **Contrast**
 
