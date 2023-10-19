@@ -15,13 +15,15 @@ Deze pagina heeft een erg lage score gekregen, er zijn een aantal problemen:
 
 Dit betekent dat sommige <frame> of <iframe> elementen in de HTML geen titel hebben. Een titel helpt om de inhoud van de frame te beschrijven. Als er een titel wordt toegevoegd kan dit een gebruiker die een schermlezer gebruikt helpen bergrijpen wat ze in de frame kunnen verwachten.  
 
-* De "links" <a> hebben geen duidelijke naam.
+* De "links" <a> hebben geen duidelijke naam. Dit kan worden verbeterd door een link een naam te geven die zet waar je naartoe gaat als je er op klikt. 
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/5b681958-27c0-4e6d-8a93-e185848df38d)
 
 
 **Contrast**
 
 Achtergrond en voorgrond kleuren hebben geen "sufficient contrast ratio". De kleuren Oranje op wit worden gebruikt en dat is voor sommige gebruikers niet te lezen.
+![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/88a6eec8-ab40-40fb-95d8-c57ef3794617)
+
 
 
 # Handmatig
