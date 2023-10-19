@@ -21,6 +21,8 @@ Contrast
 **Keyboard**
 
 Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet geen duidelijke focus ring als je er doorheen gaat. De volgorde is heel erg onlogisch en soms wordt er een element overgeslagen.
+![wiki-tabtest-SVnieuwsloten](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/2d6ea795-afda-483c-83a2-b001f9d02773)
+
 
 **Screenreader**
 De website heeft een aantal afbeeldingen die geen beschrijving hebben bij de alt, maar ook een aantal links zonder beschrijving. De met een screenreader weet je dus niet wat die link doet of wat voor afbeelding dat is. 
