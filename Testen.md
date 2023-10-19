@@ -7,14 +7,15 @@ Voor de lighthouse test heb ik de website nieuw-sloten.nl gebruikt.
 
 Deze pagina heeft een erg lage score gekregen, er zijn een aantal problemen: 
 
-Namen en Labels
+**Namen en Labels**
 
 * De afbeeldingelementen hebben geen alt attributen. Voor mensen die de afbeelding niet kunnen zien is dat niet prettig. Ik zou als oplossing voor elke afbeelding een alt attribuut toevoegen.
 * 
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/05da3ddc-e3ad-4ccb-9bfb-b1ddb772dbed)
- Dit betekent dat sommige <frame> of <iframe> elementen in de HTML geen titel hebben. Een titel helpt om de inhoud van de frame te beschrijven. Als er een titel wordt toegevoegd kan dit een gebruiker die een schermlezer gebruikt helpen bergrijpen wat ze in de frame kunnen verwachten.  
 
-* De links <a> hebben geen herkenbare naam.
+Dit betekent dat sommige <frame> of <iframe> elementen in de HTML geen titel hebben. Een titel helpt om de inhoud van de frame te beschrijven. Als er een titel wordt toegevoegd kan dit een gebruiker die een schermlezer gebruikt helpen bergrijpen wat ze in de frame kunnen verwachten.  
+
+* De "links" <a> hebben geen duidelijke naam.
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/5b681958-27c0-4e6d-8a93-e185848df38d)
 
 
