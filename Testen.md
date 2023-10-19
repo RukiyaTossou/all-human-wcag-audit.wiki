@@ -20,7 +20,7 @@ Contrast
 # Handmatig
 **Keyboard**
 
-Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet geen duidelijke focus ring als je er doorheen gaat. De volgorde is heel erg onlogisch en soms wordt er een element overgeslagen.
+Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab door deze website heen wilt gaan word dat erg lastig. Je ziet geen duidelijke focus ring als je er doorheen gaat. De volgorde is heel erg onlogisch, je begint bij 1 en 2 dan gaat hij 4 dan naar 3 en 5 en soms wordt er een element overgeslagen.
 ![wiki-tabtest-SVnieuwsloten](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/2d6ea795-afda-483c-83a2-b001f9d02773)
 
 
