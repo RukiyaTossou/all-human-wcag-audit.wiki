@@ -26,7 +26,7 @@ Ik ben begonnen met het testen van de website met mijn keyboard. Als je met tab 
 **Screenreader**
 
 De website heeft een aantal afbeeldingen die geen beschrijving hebben bij de alt, maar ook een aantal links zonder beschrijving. De met een screenreader weet je dus niet wat die link doet of wat voor afbeelding dat is. 
-Ik heb in de code van de website gezocht naar "aria". Hier wordt gebruik gemaakt van "aria-hidden", dit wordt dus niet door de screenreader gelezen dat is ook niet nodig. Verder heeft deze website geen aria labels. 
+Ik heb in de code van de website gezocht naar "aria". Hier wordt gebruik gemaakt van "aria-hidden", dit wordt dus niet door de screenreader gelezen dat is ook niet nodig. Verder heeft deze website geen "aria-label" of "aria-labelledby" gevonden. 
 ![image](https://github.com/RukiyaTossou/all-human-wcag-audit/assets/114156045/ff72706a-a027-4b08-b013-a2c166c0dc0c)
 
 
