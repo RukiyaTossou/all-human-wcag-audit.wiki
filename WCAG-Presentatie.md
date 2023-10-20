@@ -5,3 +5,5 @@ Als feedback heb ik gekregen dat ik kan zelf uitzoeken hoe ik een probleem ook e
 Bijvoorbeeld als een link geen naam heeft moet je een naam geven, maar ik moet dan ook nog uitzoeken hoe je dat dan precies doet.  
 Ook werd mij verteld dat ik de oplossingen die ik heb gevonden kan mee nemen als ik zelf aan mijn website ga werken. 
 
+
+
